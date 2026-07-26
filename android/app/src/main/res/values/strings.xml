@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Crackhead</string>
+    <string name="accessibility_service_description">Monitors app usage and enforces time limit rules to prevent excessive usage.</string>
+</resources>
